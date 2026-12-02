@@ -15,13 +15,15 @@ This assignment contains my coursework and Jupyter Notebook exercises from Modul
 
 ### Assignment Contents
 
+
 | Module | Coursework |
 |---|---|
-| Module 01 | [View Module 01](./Module%2001/) |
-| Module 02 | [View Module 02](./Module%2002/) |
-| Module 03 | [View Module 03](./Module%2003/) |
-| Module 04 | [View Module 04](./Module%2004/) |
-| Module 05 | [View Module 05](./Module%2005/) |
+| Module 01 | [View Module 01](https://github.com/wangsixuan-mc664943/CISC7204-MC664943-2026GitHub/tree/main/Module%2001) |
+| Module 02 | [View Module 02](https://github.com/wangsixuan-mc664943/CISC7204-MC664943-2026GitHub/tree/main/Module%2002) |
+| Module 03 | [View Module 03](https://github.com/wangsixuan-mc664943/CISC7204-MC664943-2026GitHub/tree/main/Module%2003) |
+| Module 04 | [View Module 04](https://github.com/wangsixuan-mc664943/CISC7204-MC664943-2026GitHub/tree/main/Module%2004) |
+| Module 05 | [View Module 05](https://github.com/wangsixuan-mc664943/CISC7204-MC664943-2026GitHub/tree/main/Module%2005) |
+
 
 [View Assignment 02 Repository](https://github.com/wangsixuan-mc664943/CISC7204-MC664943-2026GitHub)
 
